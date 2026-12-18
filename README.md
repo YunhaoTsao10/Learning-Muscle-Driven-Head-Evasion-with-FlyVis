@@ -15,8 +15,6 @@ activations):
 The policy outputs 12 muscle synergies (`--action-mode synergies`), computed from
 the moment arms of the model.
 
-![Five policies facing the same test ball](docs/demo.gif)
-
 ## Setup
 
 Tested on Ubuntu 22.04, Python 3.10, MuJoCo 3.2.5, CPU only.
@@ -53,6 +51,9 @@ for r in evade_state_synergies evade_pixels_synergies evade_flyvis_synergies \
 done
 ```
 
+
+<img width="1000" height="246" alt="demo" src="https://github.com/user-attachments/assets/569c1c38-a347-4a19-92c5-dc41636ac21a" />
+
 Figures:
 
 ```bash
@@ -72,7 +73,6 @@ Test success rate (mean action, 50 episodes per condition, one training seed):
 | FlyVis T4/T5, pooled | 90% | 58% | 86% | 84% | 79.5% |
 | FlyVis all types, pooled | 90% | 78% | 72% | 78% | 79.5% |
 
-Full report: [docs/report.pdf](docs/report.pdf). Side-by-side video: [docs/demo.mp4](docs/demo.mp4).
 
 ## Layout
 
