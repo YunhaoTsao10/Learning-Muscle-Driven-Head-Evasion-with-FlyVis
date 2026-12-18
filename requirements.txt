@@ -1,0 +1,9 @@
+mujoco>=3.1
+numpy
+imageio
+gymnasium
+stable-baselines3
+tensorboard
+torch
+matplotlib>=3.6,<3.10   # FlyVis calls matplotlib.colormaps.get_cmap (added in 3.6)
+flyvis  # then run: flyvis download-pretrained   (needs Python 3.9-3.12)

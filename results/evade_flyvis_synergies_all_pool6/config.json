@@ -1,0 +1,39 @@
+{
+  "obs_mode": "flyvis",
+  "action_mode": "synergies",
+  "frame_skip": 5,
+  "start_dist": 1.8,
+  "speed": [
+    2.5,
+    3.5
+  ],
+  "approach_cone_deg": [
+    20.0,
+    10.0
+  ],
+  "aim_offset": 0.08,
+  "launch_delay": [
+    0.2,
+    0.5
+  ],
+  "ball_radius": 0.05,
+  "head_radius": 0.095,
+  "after_pass": 0.3,
+  "upright_sigma_deg": 20.0,
+  "w_upright": 1.0,
+  "w_effort": 0.1,
+  "w_near": 1.0,
+  "near_margin": 0.1,
+  "hit_penalty": 50.0,
+  "fall_penalty": 50.0,
+  "dodge_bonus": 20.0,
+  "fall_deg": 90.0,
+  "pixel_size": 64,
+  "frame_stack": 4,
+  "flyvis_render_size": 128,
+  "camera_mode": "track",
+  "flyvis_cell_types": [
+    "all"
+  ],
+  "flyvis_pool_grid": 6
+}

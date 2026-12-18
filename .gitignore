@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# generated from assets/neck6d_cvt3_original.xml on first use
+assets/neck6d_task.xml
+
+# large or reproducible run outputs (keep model.zip, vecnormalize.pkl, config.json, eval.json)
+results/*/checkpoints/
+results/*/PPO_*/
+results/*/*.gif

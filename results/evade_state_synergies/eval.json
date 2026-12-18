@@ -1,0 +1,38 @@
+{
+  "normal": {
+    "success": 0.86,
+    "hit": 0.14,
+    "fell": 0.0,
+    "min_clearance_cm": 6.051,
+    "ret": 38.634,
+    "upright": 0.536,
+    "effort": 0.168
+  },
+  "slow": {
+    "success": 0.72,
+    "hit": 0.28,
+    "fell": 0.0,
+    "min_clearance_cm": 3.831,
+    "ret": 21.667,
+    "upright": 0.513,
+    "effort": 0.165
+  },
+  "fast": {
+    "success": 0.84,
+    "hit": 0.12,
+    "fell": 0.04,
+    "min_clearance_cm": 5.855,
+    "ret": 38.251,
+    "upright": 0.534,
+    "effort": 0.175
+  },
+  "wide": {
+    "success": 0.62,
+    "hit": 0.3,
+    "fell": 0.08,
+    "min_clearance_cm": 5.858,
+    "ret": 24.082,
+    "upright": 0.559,
+    "effort": 0.166
+  }
+}
