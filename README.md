@@ -1,5 +1,7 @@
 # Learning Muscle-Driven Head Evasion with FlyVis
 
+**English** | [简体中文](README_zh.md)
+
 EC518 final project. A musculoskeletal neck model (MyoConverter Neck6D, 72 muscles)
 in MuJoCo learns with PPO to move the head out of the path of a thrown ball.
 All policies share the same control head (MLP, 2 x 256) and differ only in what
